@@ -46,3 +46,10 @@ Open [http://localhost:3000](http://localhost:3000).
 - **X500 Quadcopter, EAMS Hexacopter & Airfoil Propeller (`public/models/oss/`)**: Adapted from [`hakoniwalab/hakoniwa-threejs-drone`](https://github.com/hakoniwalab/hakoniwa-threejs-drone) under the **MIT License**.
 - **Commercial Quadcopter (`public/models/oss/amv-drone.glb`)**: Adapted from [`amvlab/aircraft-models`](https://github.com/amvlab/aircraft-models) under **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/); normalized scale and pivot for studio inspection.
 - **Studio Lighting HDRI (`public/hdri/studio.hdr`)**: `studio_small_09` from [Poly Haven](https://polyhaven.com/) under **CC0**.
+
+
+## Project Documentation
+
+**AeroForge Project Report**
+
+[View / Download Project Report](./AeroForge_Project_Report_Updated.docx)
